@@ -72,6 +72,7 @@ void runTurnLeft();
 void runTurnRight();
 void runPissLeftPose();
 void runPissRightPose();
+void runCompact();
 
 // ====== POSES ======
 inline void runRestPose() {
@@ -622,4 +623,18 @@ inline void runPissRightPose() {
   }
   runStandPose(1);
   if (currentCommand == "pissright") currentCommand = "";
+}
+
+inline void runCompact() {
+  Serial.println(F("Compact"));
+  setFace("rest");
+  setServoAngle(L1, 90);
+  setServoAngle(R1, 90);
+  setServoAngle(L2, 90);
+  setServoAngle(R2, 90);
+
+  setServoAngle(L3, 0);
+  setServoAngle(R3, 180);
+  setServoAngle(L4, 180);
+  setServoAngle(R2, 0);
 }

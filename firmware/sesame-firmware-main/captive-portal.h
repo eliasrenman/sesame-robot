@@ -18,33 +18,33 @@ const char index_html[] PROGMEM = R"rawliteral(
       --content-color-darker: #cc6b29;
       --content-color-glow: rgba(255, 140, 66, 0.3);
     }
-    
+
     * {
       user-select: none;
       -webkit-user-select: none;
       -webkit-touch-callout: none;
     }
-    
-    body { 
-      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
-      text-align: center; 
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      text-align: center;
       background: linear-gradient(135deg, #0a0a0a, #1a1a2e);
-      color: #e0e0e0; 
-      touch-action: manipulation; 
+      color: #e0e0e0;
+      touch-action: manipulation;
       margin: 0;
       padding: 10px;
       overflow-x: hidden;
       box-sizing: border-box;
     }
-    
-    h2 { 
+
+    h2 {
       margin: 10px 0 20px 0;
       color: #fff;
       font-size: 32px;
       font-weight: 600;
       text-shadow: 0 2px 4px rgba(0,0,0,0.5);
     }
-    
+
     /* Command Queue Status */
     .command-queue {
       font-size: 12px;
@@ -55,7 +55,7 @@ const char index_html[] PROGMEM = R"rawliteral(
       color: #ff6b6b;
       font-weight: bold;
     }
-    
+
     /* Section Containers */
     .sections-container {
       display: flex;
@@ -64,7 +64,7 @@ const char index_html[] PROGMEM = R"rawliteral(
       max-width: 1400px;
       margin: 0 auto;
     }
-    
+
     .section {
       background: rgba(30, 30, 30, 0.8);
       border: 1px solid #333;
@@ -76,7 +76,7 @@ const char index_html[] PROGMEM = R"rawliteral(
       box-shadow: 0 4px 20px rgba(0,0,0,0.3);
       box-sizing: border-box;
     }
-    
+
     .section-title {
       font-size: 16px;
       font-weight: 600;
@@ -85,92 +85,92 @@ const char index_html[] PROGMEM = R"rawliteral(
       text-transform: uppercase;
       letter-spacing: 1px;
     }
-    
+
     /* Button Base Styles */
-    button { 
+    button {
       background: linear-gradient(145deg, #3a3a3a, #2a2a2a);
-      border: none; 
-      color: #e0e0e0; 
-      padding: 15px; 
-      font-size: 18px; 
-      border-radius: 12px; 
-      cursor: pointer; 
+      border: none;
+      color: #e0e0e0;
+      padding: 15px;
+      font-size: 18px;
+      border-radius: 12px;
+      cursor: pointer;
       box-shadow: 0 4px 8px rgba(0,0,0,0.3);
       transition: all 0.1s;
       font-weight: 500;
     }
-    button:active { 
+    button:active {
       box-shadow: 0 2px 4px rgba(0,0,0,0.3);
-      transform: translateY(2px); 
+      transform: translateY(2px);
     }
-    
+
     /* D-Pad Controls */
-    .dpad-container { 
-      display: flex; 
+    .dpad-container {
+      display: flex;
       flex-direction: column;
       align-items: center;
       gap: 15px;
       width: 100%;
     }
-    .dpad { 
-      display: grid; 
-      grid-template-columns: repeat(3, 1fr); 
-      grid-template-rows: repeat(2, 1fr); 
+    .dpad {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(2, 1fr);
       gap: 12px;
       width: 100%;
       max-width: 294px;
       aspect-ratio: 3 / 2;
     }
-    .dpad button { 
-      font-size: 35px; 
-      border: 2px solid #555; 
+    .dpad button {
+      font-size: 35px;
+      border: 2px solid #555;
       color: #fff;
       width: 100%;
       height: 100%;
       min-height: 70px;
     }
-    .spacer { 
-      visibility: hidden; 
+    .spacer {
+      visibility: hidden;
     }
-    
+
     /* Pose Grid */
-    .grid { 
-      display: grid; 
-      grid-template-columns: repeat(3, 1fr); 
-      gap: 10px; 
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
     }
-    .btn-pose { 
+    .btn-pose {
       background: linear-gradient(145deg, var(--content-color), var(--content-color-dark));
       padding: 12px 8px;
       font-size: 15px;
     }
-    .btn-pose:active { 
+    .btn-pose:active {
       background: linear-gradient(145deg, var(--content-color-dark), var(--content-color-darker));
     }
-    
+
     /* Special Buttons */
-    .btn-stop-all { 
+    .btn-stop-all {
       background: linear-gradient(145deg, #e63946, #c92a35);
-      width: 100%; 
-      font-size: 20px; 
-      padding: 18px; 
+      width: 100%;
+      font-size: 20px;
+      padding: 18px;
       box-shadow: 0 6px 12px rgba(230, 57, 70, 0.4);
       border: 2px solid #ff6b6b;
       color: #fff;
       text-transform: uppercase;
       letter-spacing: 2px;
     }
-    .btn-stop-all:active { 
+    .btn-stop-all:active {
       background: linear-gradient(145deg, #c92a35, #a8222c);
-      transform: translateY(3px); 
+      transform: translateY(3px);
     }
-    
-    .btn-settings { 
+
+    .btn-settings {
       background: linear-gradient(145deg, #555, #444);
       padding: 12px 25px;
       font-size: 16px;
     }
-    
+
     /* Motor Controls */
     .lock-indicator {
       font-size: 11px;
@@ -182,7 +182,7 @@ const char index_html[] PROGMEM = R"rawliteral(
     .lock-indicator.active {
       display: block;
     }
-    
+
     .motor-controls {
       margin-top: 10px;
     }
@@ -231,7 +231,7 @@ const char index_html[] PROGMEM = R"rawliteral(
       background: #666;
       cursor: not-allowed;
     }
-    
+
     /* Gamepad Status */
     .gamepad-status {
       font-size: 13px;
@@ -247,33 +247,33 @@ const char index_html[] PROGMEM = R"rawliteral(
       color: #2ecc71;
       background: rgba(46, 204, 113, 0.1);
     }
-    
+
     /* Settings Panel */
-    .settings-panel { 
-      display: none; 
-      position: fixed; 
-      top: 0; 
-      left: 0; 
-      width: 100%; 
-      height: 100%; 
-      background: rgba(0,0,0,0.9); 
-      z-index: 100; 
+    .settings-panel {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.9);
+      z-index: 100;
       backdrop-filter: blur(8px);
       overflow-y: auto;
     }
-    .settings-content { 
+    .settings-content {
       background: linear-gradient(145deg, #1e1e1e, #2a2a2a);
-      border: 1px solid #444; 
-      max-width: 400px; 
-      margin: 30px auto; 
-      padding: 25px; 
-      border-radius: 20px; 
-      text-align: left; 
-      box-shadow: 0 10px 40px rgba(0,0,0,0.6); 
+      border: 1px solid #444;
+      max-width: 400px;
+      margin: 30px auto;
+      padding: 25px;
+      border-radius: 20px;
+      text-align: left;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.6);
     }
-    .settings-content h3 { 
-      color: var(--content-color); 
-      margin-top: 0; 
+    .settings-content h3 {
+      color: var(--content-color);
+      margin-top: 0;
       text-align: center;
       font-size: 24px;
     }
@@ -290,40 +290,40 @@ const char index_html[] PROGMEM = R"rawliteral(
       text-transform: uppercase;
       letter-spacing: 1px;
     }
-    .settings-content label { 
-      display: block; 
-      margin-top: 12px; 
-      font-weight: 500; 
+    .settings-content label {
+      display: block;
+      margin-top: 12px;
+      font-weight: 500;
       color: #ccc;
       font-size: 13px;
     }
-    .settings-content input, 
-    .settings-content select { 
-      width: 100%; 
-      padding: 10px; 
-      margin-top: 5px; 
-      background: #333; 
-      color: #fff; 
-      border: 1px solid #555; 
-      border-radius: 8px; 
+    .settings-content input,
+    .settings-content select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      background: #333;
+      color: #fff;
+      border: 1px solid #555;
+      border-radius: 8px;
       box-sizing: border-box;
       font-size: 14px;
     }
-    .btn-save { 
+    .btn-save {
       background: linear-gradient(145deg, #2ecc71, #27ae60);
       box-shadow: 0 4px 8px rgba(46, 204, 113, 0.3);
-      width: 100%; 
-      margin-top: 25px; 
-      color: #fff; 
+      width: 100%;
+      margin-top: 25px;
+      color: #fff;
     }
-    .btn-close { 
+    .btn-close {
       background: linear-gradient(145deg, #e74c3c, #c0392b);
       box-shadow: 0 4px 8px rgba(231, 76, 60, 0.3);
-      width: 100%; 
-      margin-top: 12px; 
-      color: #fff; 
+      width: 100%;
+      margin-top: 12px;
+      color: #fff;
     }
-    
+
     /* Desktop Layout */
     @media (min-width: 1024px) {
       body {
@@ -363,7 +363,7 @@ const char index_html[] PROGMEM = R"rawliteral(
 <body>
   <h2 id="robotTitle">Loading...</h2>
   <div class="command-queue" id="queueStatus">Command Queue: 0/3</div>
-  
+
   <div class="sections-container">
     <div class="section-column">
       <!-- Movement Control Section -->
@@ -374,7 +374,7 @@ const char index_html[] PROGMEM = R"rawliteral(
         <div class="spacer"></div>
         <button onmousedown="move('forward')" onmouseup="stop()" ontouchstart="move('forward')" ontouchend="stop()">&#9650;</button>
         <div class="spacer"></div>
-        
+
         <button onmousedown="move('left')" onmouseup="stop()" ontouchstart="move('left')" ontouchend="stop()">&#9664;</button>
         <button onmousedown="move('backward')" onmouseup="stop()" ontouchstart="move('backward')" ontouchend="stop()">&#9660;</button>
         <button onmousedown="move('right')" onmouseup="stop()" ontouchstart="move('right')" ontouchend="stop()">&#9654;</button>
@@ -404,6 +404,7 @@ const char index_html[] PROGMEM = R"rawliteral(
           <button class="btn-pose" onclick="pose('crab')">Crab</button>
           <button class="btn-pose" onclick="pose('pissleft')">Piss L</button>
           <button class="btn-pose" onclick="pose('pissright')">Piss R</button>
+          <button class="btn-pose" onclick="pose('compact')">Compact</button>
         </div>
       </div>
     </div>
@@ -423,7 +424,7 @@ const char index_html[] PROGMEM = R"rawliteral(
   <div id="settingsPanel" class="settings-panel">
     <div class="settings-content">
       <h3>Settings</h3>
-      
+
       <div class="settings-section">
         <h4>Animation Parameters</h4>
         <label>Frame Delay (ms):</label>
@@ -468,7 +469,7 @@ const char index_html[] PROGMEM = R"rawliteral(
         <div style="font-size:11px;color:#666;margin-top:4px;">Allowed: a-z, 0-9, - (spaces/Polish chars auto-corrected)</div>
         <button onclick="saveDeviceName()" style="width:100%;padding:10px;margin-top:10px;background:#3498db;color:#fff;border:none;cursor:pointer;border-radius:8px;font-size:13px;">Save Name</button>
         <div id="deviceNameStatus" style="margin-top:8px;font-size:12px;color:#888;"></div>
-        
+
         <label style="margin-top:20px;">AP Password:</label>
         <div style="display:flex;gap:5px;">
           <input type="password" id="apPass" placeholder="Min 8 characters" minlength="8" style="flex:1;">
@@ -504,7 +505,7 @@ const char index_html[] PROGMEM = R"rawliteral(
     <div class="settings-content">
       <h3>Manual Motor Control</h3>
       <div class="lock-indicator" id="lockIndicator">Locked during animations</div>
-      
+
       <div class="settings-section">
         <div class="motor-controls">
           <div class="motor-slider">
@@ -580,16 +581,16 @@ function saveApPassword() {
   const statusEl = document.getElementById('apPassStatus');
   const passInput = document.getElementById('apPass');
   const newPassword = passInput.value;
-  
+
   if (newPassword.length < 8) {
     statusEl.textContent = 'Password must be at least 8 characters';
     statusEl.style.color = '#e74c3c';
     return;
   }
-  
+
   statusEl.textContent = 'Saving...';
   statusEl.style.color = '#f39c12';
-  
+
   fetch('/setApPassword?password=' + encodeURIComponent(newPassword))
     .then(r => r.text())
     .then(msg => {
@@ -621,16 +622,16 @@ function saveDeviceName() {
   const statusEl = document.getElementById('deviceNameStatus');
   const inputEl = document.getElementById('deviceName');
   let originalName = inputEl.value.trim();
-  
+
   if (!originalName) {
     statusEl.textContent = 'Please enter a device name';
     statusEl.style.color = '#e74c3c';
     return;
   }
-  
+
   const validatedName = validateHostname(originalName);
   const normalizedOriginal = originalName.toLowerCase().replace(/\s+/g, '-');
-  
+
   // Only show correction if there are actual invalid characters (not just case difference)
   if (validatedName.toLowerCase() !== normalizedOriginal) {
     statusEl.textContent = 'Name corrected: ' + validatedName;
@@ -639,7 +640,7 @@ function saveDeviceName() {
     statusEl.textContent = 'Saving...';
     statusEl.style.color = '#f39c12';
   }
-  
+
   fetch('/setHostname?hostname=' + encodeURIComponent(validatedName))
     .then(r => r.text())
     .then(msg => {
@@ -658,7 +659,7 @@ function scanWiFi() {
   const selectEl = document.getElementById('wifiSSID');
   statusEl.textContent = 'Scanning...';
   statusEl.style.color = '#f39c12';
-  
+
   fetch('/scan')
     .then(r => r.json())
     .then(networks => {
@@ -682,16 +683,16 @@ function connectWiFi() {
   const ssid = document.getElementById('wifiSSID').value;
   const pass = document.getElementById('wifiPass').value;
   const statusEl = document.getElementById('wifiStatus');
-  
+
   if (!ssid) {
     statusEl.textContent = 'Please select a network';
     statusEl.style.color = '#e74c3c';
     return;
   }
-  
+
   statusEl.textContent = 'Connecting...';
   statusEl.style.color = '#f39c12';
-  
+
   fetch('/wificonnect?ssid=' + encodeURIComponent(ssid) + '&pass=' + encodeURIComponent(pass))
     .then(() => {
       statusEl.textContent = 'Saved! Rebooting...';
@@ -706,7 +707,7 @@ function connectWiFi() {
 
 function resetWiFi() {
   if (!confirm('Reset saved WiFi credentials?')) return;
-  
+
   fetch('/resetwifi')
     .then(() => {
       alert('WiFi reset. Sesame will restart in AP-only mode.');
@@ -730,10 +731,10 @@ function loadDeviceName() {
       // sesame-green -> Sesame Green, sesame-robot -> Sesame Robot
       let friendlyName = data.hostname || 'Sesame';
       friendlyName = friendlyName.replace(/-/g, ' ');
-      friendlyName = friendlyName.split(' ').map(word => 
+      friendlyName = friendlyName.split(' ').map(word =>
         word.charAt(0).toUpperCase() + word.slice(1)
       ).join(' ');
-      
+
       document.getElementById('robotTitle').textContent = friendlyName;
       document.title = friendlyName + ' Controller';
     })
@@ -752,14 +753,14 @@ function loadTheme() {
 function applyTheme(color) {
   const root = document.documentElement;
   root.style.setProperty('--content-color', color);
-  
+
   // Calculate darker shades
   const rgb = hexToRgb(color);
   if (rgb) {
     const dark = `rgb(${Math.max(0, rgb.r - 20)}, ${Math.max(0, rgb.g - 20)}, ${Math.max(0, rgb.b - 20)})`;
     const darker = `rgb(${Math.max(0, rgb.r - 40)}, ${Math.max(0, rgb.g - 40)}, ${Math.max(0, rgb.b - 40)})`;
     const glow = `rgba(${rgb.r}, ${rgb.g}, ${rgb.b}, 0.3)`;
-    
+
     root.style.setProperty('--content-color-dark', dark);
     root.style.setProperty('--content-color-darker', darker);
     root.style.setProperty('--content-color-glow', glow);
@@ -817,23 +818,23 @@ function lockMotors(duration = 3000) {
   }, duration);
 }
 
-function move(dir) { 
+function move(dir) {
   if (!canSendCommand()) return;
   incrementQueue();
-  fetch('/cmd?go=' + dir).catch(console.log); 
+  fetch('/cmd?go=' + dir).catch(console.log);
 }
 
-function stop() { 
+function stop() {
   commandQueue = 0;
   updateQueueStatus();
-  fetch('/cmd?stop=1').catch(console.log); 
+  fetch('/cmd?stop=1').catch(console.log);
 }
 
-function pose(name) { 
+function pose(name) {
   if (!canSendCommand()) return;
   incrementQueue();
   lockMotors(3000);
-  fetch('/cmd?pose=' + name).catch(console.log); 
+  fetch('/cmd?pose=' + name).catch(console.log);
 }
 
 function updateMotor(motorNum, value) {
@@ -850,12 +851,12 @@ function openSettings() {
     document.getElementById('walkCycles').value = data.walkCycles || 10;
     document.getElementById('motorCurrentDelay').value = data.motorCurrentDelay || 20;
     document.getElementById('motorSpeed').value = data.motorSpeed || 'medium';
-    
+
     // Load theme settings
     const savedColor = localStorage.getItem('themeColor') || '#ff8c42';
     const colorSelect = document.getElementById('themeColor');
     const customColorInput = document.getElementById('customColor');
-    
+
     // Check if saved color matches a preset
     let matchFound = false;
     for (let option of colorSelect.options) {
@@ -865,26 +866,26 @@ function openSettings() {
         break;
       }
     }
-    
+
     if (!matchFound) {
       colorSelect.value = 'custom';
       customColorInput.value = savedColor;
       customColorInput.style.display = 'block';
     }
-    
+
     document.getElementById('settingsPanel').style.display = 'block';
   }).catch(() => {
     // Fallback if settings endpoint doesn't exist yet
     document.getElementById('frameDelay').value = 100;
     document.getElementById('walkCycles').value = 10;
     document.getElementById('motorCurrentDelay').value = 20;
-    
+
     const savedColor = localStorage.getItem('themeColor') || '#ff8c42';
     document.getElementById('themeColor').value = savedColor;
-    
+
     document.getElementById('settingsPanel').style.display = 'block';
   });
-  
+
   // Add event listener for theme color change
   document.getElementById('themeColor').addEventListener('change', function() {
     const customColorInput = document.getElementById('customColor');
@@ -895,14 +896,14 @@ function openSettings() {
       applyTheme(this.value);
     }
   });
-  
+
   document.getElementById('customColor').addEventListener('input', function() {
     applyTheme(this.value);
   });
 }
 
-function closeSettings() { 
-  document.getElementById('settingsPanel').style.display = 'none'; 
+function closeSettings() {
+  document.getElementById('settingsPanel').style.display = 'none';
 }
 
 function openMotorControl() {
@@ -932,14 +933,14 @@ function saveSettings() {
   const wc = document.getElementById('walkCycles').value;
   const mcd = document.getElementById('motorCurrentDelay').value;
   const ms = document.getElementById('motorSpeed').value;
-  
+
   // Save theme color
   const colorSelect = document.getElementById('themeColor');
   const customColorInput = document.getElementById('customColor');
   const themeColor = colorSelect.value === 'custom' ? customColorInput.value : colorSelect.value;
   localStorage.setItem('themeColor', themeColor);
   applyTheme(themeColor);
-  
+
   fetch(`/setSettings?frameDelay=${fd}&walkCycles=${wc}&motorCurrentDelay=${mcd}&motorSpeed=${ms}`)
     .then(() => closeSettings())
     .catch(() => closeSettings());
