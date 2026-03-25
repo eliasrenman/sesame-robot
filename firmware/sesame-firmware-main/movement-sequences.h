@@ -633,8 +633,9 @@ inline void runCompact() {
   setServoAngle(L2, 90);
   setServoAngle(R2, 90);
 
-  setServoAngle(L3, 0);
-  setServoAngle(R3, 180);
-  setServoAngle(L4, 180);
-  setServoAngle(R2, 0);
+  setServoAngle(L3, 180);
+  setServoAngle(R3, 0);
+  setServoAngle(L4, 0);
+  setServoAngle(R4, 180);
+  if (currentCommand == "compact") currentCommand = "";
 }
